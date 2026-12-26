@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light" />
+  <title>Surya Teja Reddy — Digital, AI &amp; Web</title>
+  <meta name="description"
+    content="Portfolio of Sanagala Surya Teja Reddy — Computer Science Engineering undergraduate at PVPSIT building AI, machine learning, cloud and full-stack web applications." />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000000'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='30' font-weight='300' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Zilla+Slab:ital,wght@0,300;0,400;1,300&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Custom Hello Monday-style cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__label">View</span>
+  </div>
+  <div class="cursor-trail" id="cursor-trail" aria-hidden="true"></div>
+
+  <!-- Top bar (stacked wordmark + Monday countdown) -->
+  <header class="topbar" id="topbar">
+    <a class="wordmark" href="#home" aria-label="Sanagala Surya Teja Reddy, back to top">
+      <span>SANAGALA SURYA</span>
+      <span>TEJA REDDY</span>
+      <span class="wordmark__sub">/DEV</span>
+    </a>
+
+    <div class="monday-badge" aria-label="Availability and day countdown">
+      <span class="monday-badge__cal" aria-hidden="true">
+        <span class="monday-badge__top"></span>
+        <span class="monday-badge__num" id="monday-days">3</span>
+      </span>
+      <span class="monday-badge__text" id="monday-text">3 days until Monday</span>
+    </div>
+  </header>
+
+  <!-- Right-edge organic black blob navigation (Hello Monday signature) -->
+  <div class="blob-nav" id="blob-nav">
+    <button class="blob-trigger" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer"
+      aria-label="Open navigation menu">
+      <svg class="blob-trigger__shape" viewBox="0 0 120 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M120,0 L120,220 C88,200 62,168 54,132 C46,96 68,54 120,0 Z" />
+      </svg>
+      <span class="blob-trigger__bars" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-drawer" aria-label="Primary navigation" aria-hidden="true">
+      <div class="nav-drawer__inner">
+        <p class="nav-drawer__eyebrow">Navigate</p>
+        <ul class="nav-drawer__list">
+          <li><a href="#home"><span>00</span>Home</a></li>
+          <li><a href="#work"><span>01</span>Selected Work</a></li>
+          <li><a href="#about"><span>02</span>About Me</a></li>
+          <li><a href="#skills"><span>03</span>Toolkit</a></li>
+          <li><a href="#education"><span>04</span>Education &amp; Certs</a></li>
+          <li><a href="#contact"><span>05</span>Contact</a></li>
+        </ul>
+        <div class="nav-drawer__meta">
+          <a href="Surya_Teja_Reddy_Resume.pdf" target="_blank" rel="noopener">Resume (PDF) &#8599;</a>
+          <a href="https://github.com/suryatejareddy195" target="_blank" rel="noopener">GitHub &#8599;</a>
+          <a href="https://www.linkedin.com/in/surya-s-b27411310" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+          <a href="https://leetcode.com/u/33I07jbPLe/" target="_blank" rel="noopener">LeetCode &#8599;</a>
+          <a href="https://www.codechef.com/users/surya_reddy_05" target="_blank" rel="noopener">CodeChef &#8599;</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO (Hello Monday layout) ============ -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero__stage">
+        <!-- Hand-drawn monochrome animated line-art centerpiece -->
+        <div class="hero__art" aria-hidden="true">
+          <svg class="hero-svg" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Floating playful doodles -->
+            <g class="doodle-float-1" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M126 112 L138 96 L150 112 L138 128 Z" />
+              <path d="M98 188 Q112 174 126 188 T154 188" />
+            </g>
+            <g class="doodle-float-2" stroke="#000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="512" cy="108" r="14" />
+              <path d="M512 86 V78 M512 138 V130 M490 108 H482 M542 108 H534" />
+              <path d="M482 198 L516 182 L502 216 L496 202 Z" />
+            </g>
+
+            <!-- Hand-drawn desk & character -->
+            <path d="M150 292 C230 288 410 288 490 292" stroke="#000" stroke-width="3" stroke-linecap="round" />
+            <path d="M190 292 L184 336 M450 292 L456 336" stroke="#000" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Character head & expressive hair -->
+            <path d="M286 106 C286 76 354 76 354 108 C354 134 338 152 320 152 C302 152 286 134 286 106 Z" fill="#fff"
+              stroke="#000" stroke-width="2.8" />
+            <path d="M284 102 C288 70 326 60 352 78 C362 86 360 102 354 106 C342 90 310 86 284 102 Z" fill="#000" />
+            <!-- Blinking eyes -->
+            <g class="hero-eyes">
+              <circle cx="309" cy="112" r="3.2" fill="#000" />
+              <circle cx="331" cy="112" r="3.2" fill="#000" />
+            </g>
+            <path d="M312 126 Q320 133 328 126" stroke="#000" stroke-width="2.4" stroke-linecap="round" />
+
+            <!-- Torso & arms typing -->
+            <path d="M292 154 C272 168 258 202 254 238 L386 238 C382 202 368 168 348 154" fill="#fff" stroke="#000"
+              stroke-width="2.8" stroke-linejoin="round" />
+            <!-- Laptop -->
+            <path d="M254 226 L386 226 L396 290 L244 290 Z" fill="#f6f5f3" stroke="#000" stroke-width="2.8"
+              stroke-linejoin="round" />
+            <path d="M266 238 H374 V278 H266 Z" fill="#fff" stroke="#000" stroke-width="2" />
+            <!-- Animated code lines on screen -->
+            <g class="code-pulse" stroke="#000" stroke-width="2.2" stroke-linecap="round">
+              <path d="M280 250 H322" />
+              <path d="M280 260 H352" />
+              <path d="M280 270 H308" />
+            </g>
+            <!-- Coffee mug -->
+            <path d="M412 256 H442 V290 H412 Z" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M442 264 C452 264 452 280 442 280" stroke="#000" stroke-width="2.5" />
+            <path class="steam-wiggle" d="M422 246 Q418 238 424 230 M433 246 Q429 238 435 230" stroke="#000"
+              stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="hero__copy">
+          <p class="hero__subtitle">I make digital <em>(and useful)</em>&hellip;</p>
+          <h1 class="hero__headline" aria-live="polite">
+            <span class="hero__word is-active">Products</span>
+            <span class="hero__word">AI Systems</span>
+            <span class="hero__word">Web Apps</span>
+            <span class="hero__word">Interfaces</span>
+          </h1>
+        </div>
+
+        <a class="scroll-dot" href="#work" aria-label="Scroll down to selected work">
+          <span class="scroll-dot__track"><span class="scroll-dot__ball"></span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT ============ -->
+    <section class="statement" aria-label="Introduction statement">
+      <div class="shell statement__grid">
+        <p class="eyebrow" data-reveal>Sanagala Surya Teja Reddy</p>
+        <div data-reveal>
+          <h2 class="display display--md">
+            A booster rocket for ideas,<br />AI systems &amp; <em>web products.</em>
+          </h2>
+          <p class="statement__body">
+            Motivated Computer Science undergraduate at Prasad V. Potluri Siddhartha
+            Institute of Technology with a strong foundation in programming, problem-solving,
+            and software development. Passionate about Artificial Intelligence, Machine Learning,
+            and Cloud Computing &mdash; turning data and clean APIs into tools people actually use.
+          </p>
+          <a class="serif-link" href="#about">More about me <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK (ONLY the 4 GitHub projects) ============ -->
+    <section class="work" id="work">
+      <div class="shell">
+        <div class="work__head" data-reveal>
+          <h2 class="display">Selected work<sup>(04)</sup></h2>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <span class="filters__label">Filter by</span>
+            <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button class="filter" data-filter="web" aria-pressed="false">Web Apps</button>
+          </div>
+        </div>
+
+        <div class="projects">
+          <!-- 01: Crypto Screener (Resume + GitHub) -->
+          <article class="project" data-cat="ai" data-reveal>
+            <a class="project__media" href="https://github.com/suryatejareddy195/crypto-screener" target="_blank"
+              rel="noopener" data-cursor="View" aria-label="Crypto Screener on GitHub">
+              <div class="project__canvas project__canvas--blue">
+                <svg viewBox="0 0 640 420" aria-hidden="true">
+                  <circle cx="456" cy="146" r="128" fill="#a8c2f8" opacity="0.55" />
+                  <g stroke="#000" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M96 306 L96 246 M96 268 L164 234 L224 260 L292 182 L352 214 L418 134" />
+                    <path d="M96 306 H548" opacity="0.25" />
+                    <path d="M178 312 v-34 M258 312 v-60 M338 312 v-44 M418 312 v-78 M498 312 v-52" />
+                  </g>
+                  <circle cx="418" cy="134" r="11" fill="#fff" stroke="#000" stroke-width="5" />
+                  <g fill="#000">
+                    <rect x="424" y="242" width="124" height="13" rx="6.5" />
+                    <rect x="424" y="268" width="84" height="13" rx="6.5" opacity="0.5" />
+                  </g>
+                </svg>
+              </div>
+              <span class="project__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="project__info">
+              <h3 class="project__title"><a href="https://github.com/suryatejareddy195/crypto-screener" target="_blank"
+                  rel="noopener">Crypto Screener</a></h3>
+              <p class="project__tags">AI &amp; ML &middot; Quantitative Analysis &middot; Streamlit</p>
+              <p class="project__desc">Cryptocurrency analysis engine predicting next-candle directional probabilities
+                (P(UP) / P(DOWN)) from historical market data and technical indicators.</p>
+              <details class="project__more">
+                <summary>Project notes</summary>
+                <dl class="project__facts">
+                  <div>
+                    <dt>Focus</dt>
+                    <dd>Calibrated directional probability pipeline replacing naive rule-based scoring.</dd>
+                  </div>
+                  <div>
+                    <dt>Stack</dt>
+                    <dd>Python &middot; Machine Learning &middot; Technical Indicators &middot; Streamlit</dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="project__links"><a href="https://github.com/suryatejareddy195/crypto-screener" target="_blank"
+                  rel="noopener">github.com/suryatejareddy195/crypto-screener &#8599;</a></p>
+            </div>
+          </article>
+
+          <!-- 02: Movie Search Web Application (Resume + GitHub) -->
+          <article class="project project--tall" data-cat="web" data-reveal>
+            <a class="project__media" href="https://github.com/suryatejareddy195/movie-search" target="_blank"
+              rel="noopener" data-cursor="View" aria-label="Movie Search Web Application on GitHub">
+              <div class="project__canvas project__canvas--peach">
+                <svg viewBox="0 0 640 520" aria-hidden="true">
+                  <circle cx="210" cy="220" r="144" fill="#ffb894" opacity="0.5" />
+                  <rect x="176" y="132" width="292" height="236" rx="12" fill="#fff" stroke="#000" stroke-width="5" />
+                  <rect x="176" y="132" width="292" height="36" rx="12" fill="#000" />
+                  <circle cx="202" cy="150" r="5" fill="#fff" />
+                  <circle cx="220" cy="150" r="5" fill="#fff" opacity="0.45" />
+                  <rect x="202" y="192" width="108" height="148" rx="6" fill="#000" />
+                  <circle cx="256" cy="256" r="24" fill="none" stroke="#ffb894" stroke-width="5" />
+                  <path d="M249 246 L270 256 L249 266 Z" fill="#ffb894" />
+                  <g fill="#000">
+                    <rect x="332" y="202" width="112" height="13" rx="6.5" />
+                    <rect x="332" y="228" width="84" height="13" rx="6.5" opacity="0.5" />
+                    <rect x="332" y="254" width="98" height="13" rx="6.5" opacity="0.35" />
+                    <rect x="332" y="302" width="78" height="24" rx="12" />
+                  </g>
+                </svg>
+              </div>
+              <span class="project__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="project__info">
+              <h3 class="project__title"><a href="https://github.com/suryatejareddy195/movie-search" target="_blank"
+                  rel="noopener">Movie Search Web Application</a></h3>
+              <p class="project__tags">Web Apps &middot; Frontend &middot; OMDb API</p>
+              <p class="project__desc">Responsive web application to search any movie title and retrieve posters,
+                release years, and IMDb ratings dynamically via the OMDb API.</p>
+              <details class="project__more">
+                <summary>Project notes</summary>
+                <dl class="project__facts">
+                  <div>
+                    <dt>Focus</dt>
+                    <dd>Live OMDb API integration with poster fallback and clean query-driven UI.</dd>
+                  </div>
+                  <div>
+                    <dt>Stack</dt>
+                    <dd>HTML &middot; CSS &middot; JavaScript &middot; OMDb API</dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="project__links"><a href="https://github.com/suryatejareddy195/movie-search" target="_blank"
+                  rel="noopener">github.com/suryatejareddy195/movie-search &#8599;</a></p>
+            </div>
+          </article>
+
+          <!-- 03: AI-Powered Bill & Receipt Explainer (GitHub) -->
+          <article class="project" data-cat="ai" data-reveal>
+            <a class="project__media" href="https://github.com/suryatejareddy195/bill-explainer" target="_blank"
+              rel="noopener" data-cursor="View" aria-label="AI-Powered Bill and Receipt Explainer on GitHub">
+              <div class="project__canvas project__canvas--mint">
+                <svg viewBox="0 0 640 420" aria-hidden="true">
+                  <circle cx="430" cy="194" r="130" fill="#90dbb7" opacity="0.52" />
+                  <path d="M180 88 H372 V332 L348 316 L324 332 L300 316 L276 332 L252 316 L228 332 L204 316 L180 332 Z"
+                    fill="#fff" stroke="#000" stroke-width="5" stroke-linejoin="round" />
+                  <g stroke="#000" stroke-width="5" stroke-linecap="round">
+                    <path d="M214 140 H338" />
+                    <path d="M214 172 H302" />
+                    <path d="M214 204 H326" />
+                    <path d="M214 248 H338" stroke-dasharray="8 10" />
+                    <path d="M214 280 H282" />
+                  </g>
+                  <circle cx="448" cy="242" r="46" fill="#000" />
+                  <path d="M430 242 L443 255 L468 228" stroke="#fff" stroke-width="6" stroke-linecap="round"
+                    stroke-linejoin="round" fill="none" />
+                </svg>
+              </div>
+              <span class="project__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="project__info">
+              <h3 class="project__title"><a href="https://github.com/suryatejareddy195/bill-explainer" target="_blank"
+                  rel="noopener">AI Bill &amp; Receipt Explainer</a></h3>
+              <p class="project__tags">AI &amp; ML &middot; FastAPI &middot; React &middot; OCR</p>
+              <p class="project__desc">Extracts text from uploaded bills and receipts (JPG, PNG, PDF), verifies totals
+                and taxes, explains charges via Groq AI, and stores history in MongoDB.</p>
+              <details class="project__more">
+                <summary>Project notes</summary>
+                <dl class="project__facts">
+                  <div>
+                    <dt>Focus</dt>
+                    <dd>OCR extraction + LLM-grounded receipt chatbot and duplicate/tax verification.</dd>
+                  </div>
+                  <div>
+                    <dt>Stack</dt>
+                    <dd>Python &middot; FastAPI &middot; React &middot; Tesseract OCR &middot; PyMuPDF &middot; Groq
+                      &middot; MongoDB</dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="project__links"><a href="https://github.com/suryatejareddy195/bill-explainer" target="_blank"
+                  rel="noopener">github.com/suryatejareddy195/bill-explainer &#8599;</a></p>
+            </div>
+          </article>
+
+          <!-- 04: Smart Energy Consumption Forecasting (GitHub) -->
+          <article class="project" data-cat="ai" data-reveal>
+            <a class="project__media" href="https://github.com/suryatejareddy195/Energy_prediction" target="_blank"
+              rel="noopener" data-cursor="View" aria-label="Smart Energy Consumption Forecasting on GitHub">
+              <div class="project__canvas project__canvas--lilac">
+                <svg viewBox="0 0 640 420" aria-hidden="true">
+                  <circle cx="216" cy="200" r="134" fill="#c6aef5" opacity="0.52" />
+                  <path d="M336 92 L252 218 H318 L296 328 L392 192 H324 Z" fill="#fff" stroke="#000" stroke-width="5"
+                    stroke-linejoin="round" />
+                  <g stroke="#000" stroke-width="5" stroke-linecap="round">
+                    <path d="M116 286 Q164 236 212 270 T308 242" fill="none" opacity="0.45" />
+                    <path d="M432 152 H534" />
+                    <path d="M432 182 H502" opacity="0.6" />
+                    <path d="M432 212 H520" opacity="0.4" />
+                  </g>
+                </svg>
+              </div>
+              <span class="project__arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <div class="project__info">
+              <h3 class="project__title"><a href="https://github.com/suryatejareddy195/Energy_prediction"
+                  target="_blank" rel="noopener">Smart Energy Forecasting</a></h3>
+              <p class="project__tags">AI &amp; ML &middot; Full-Stack &middot; Recharts</p>
+              <p class="project__desc">Full-stack ML application forecasting household electricity consumption,
+                clustering usage patterns with K-Means, and recommending smart load shifting.</p>
+              <details class="project__more">
+                <summary>Project notes</summary>
+                <dl class="project__facts">
+                  <div>
+                    <dt>Focus</dt>
+                    <dd>Peak demand detection, regression model comparison, and K-Means pattern analysis.</dd>
+                  </div>
+                  <div>
+                    <dt>Stack</dt>
+                    <dd>React 18 &middot; Vite &middot; Recharts &middot; FastAPI &middot; scikit-learn &middot; pandas
+                    </dd>
+                  </div>
+                </dl>
+              </details>
+              <p class="project__links"><a href="https://github.com/suryatejareddy195/Energy_prediction" target="_blank"
+                  rel="noopener">github.com/suryatejareddy195/Energy_prediction &#8599;</a></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="work__foot" data-reveal>
+          <a class="serif-link serif-link--lg" href="https://github.com/suryatejareddy195?tab=repositories"
+            target="_blank" rel="noopener">View all projects on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="shell about__grid">
+        <div class="about__copy" data-reveal>
+          <p class="eyebrow">About me</p>
+          <h2 class="display display--md">
+            Building at the intersection<br />of AI, cloud &amp; <em>software.</em>
+          </h2>
+          <p class="about__lead">
+            I&rsquo;m Sanagala Surya Teja Reddy, a B.Tech Computer Science &amp; Engineering
+            student at Prasad V. Potluri Siddhartha Institute of Technology (2024&ndash;2028).
+          </p>
+          <p>
+            From quantitative crypto probability engines and OCR-powered receipt explainers
+            to energy forecasting dashboards and real-time movie search, I enjoy building
+            end-to-end applications where machine learning meets crisp, usable interfaces.
+          </p>
+          <p>
+            Outside coursework, I completed the 5-Day Kaggle AI Vibe Coding Challenge,
+            participated in the Adobe University Hackathon 2026 &amp; Code Clash, and actively
+            practice problem-solving on LeetCode and CodeChef.
+          </p>
+          <ul class="about__links">
+            <li><a class="serif-link" href="Surya_Teja_Reddy_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)
+                &#8599;</a></li>
+            <li><a class="serif-link" href="https://github.com/suryatejareddy195" target="_blank" rel="noopener">GitHub
+                &#8599;</a></li>
+            <li><a class="serif-link" href="https://www.linkedin.com/in/surya-s-b27411310" target="_blank"
+                rel="noopener">LinkedIn &#8599;</a></li>
+            <li><a class="serif-link" href="https://leetcode.com/u/33I07jbPLe/" target="_blank" rel="noopener">LeetCode
+                &#8599;</a></li>
+            <li><a class="serif-link" href="https://www.codechef.com/users/surya_reddy_05" target="_blank"
+                rel="noopener">CodeChef &#8599;</a></li>
+          </ul>
+        </div>
+
+        <figure class="about__art" data-reveal>
+          <div class="about__frame">
+            <svg viewBox="0 0 460 460" aria-hidden="true">
+              <rect width="460" height="460" fill="#f6f5f3" />
+              <g fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="230" cy="230" r="168" stroke-dasharray="6 10" opacity="0.25" />
+                <rect x="114" y="138" width="232" height="154" rx="10" fill="#fff" />
+                <path d="M114 166 H346" />
+                <circle cx="132" cy="152" r="3" fill="#000" />
+                <circle cx="144" cy="152" r="3" fill="#000" />
+                <path d="M144 202 H234 M144 222 H296 M144 242 H204 M144 262 H260" />
+                <path d="M196 292 V324 M264 292 V324 M168 324 H292" />
+                <path d="M84 352 H376" />
+              </g>
+            </svg>
+          </div>
+          <figcaption>Vijayawada, India &middot; B.Tech CSE (CGPA 8.27)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ TOOLKIT ============ -->
+    <section class="section skills" id="skills">
+      <div class="shell">
+        <div class="skills__head" data-reveal>
+          <div>
+            <p class="eyebrow">Technical Skills</p>
+            <h2 class="display">A toolkit to <em>build</em> with.</h2>
+          </div>
+          <p class="skills__note">From languages &amp; APIs<br />to core CS foundations.</p>
+        </div>
+
+        <div class="tool-rows">
+          <div class="tool-row" data-reveal>
+            <div class="tool-row__intro">
+              <p class="tool-row__num">01 /</p>
+              <h3>Languages</h3>
+              <p>Core languages for algorithms, backend services, and web interfaces.</p>
+            </div>
+            <ul class="chips">
+              <li>Java</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+
+          <div class="tool-row" data-reveal>
+            <div class="tool-row__intro">
+              <p class="tool-row__num">02 /</p>
+              <h3>Technologies</h3>
+              <p>Frameworks and APIs powering my AI and web applications.</p>
+            </div>
+            <ul class="chips">
+              <li>FastAPI</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>OMDb API</li>
+              <li>MongoDB</li>
+              <li>scikit-learn</li>
+            </ul>
+          </div>
+
+          <div class="tool-row" data-reveal>
+            <div class="tool-row__intro">
+              <p class="tool-row__num">03 /</p>
+              <h3>Developer Tools</h3>
+              <p>Daily environment for version control, debugging, and shipping.</p>
+            </div>
+            <ul class="chips">
+              <li>VS Code</li>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Linux</li>
+            </ul>
+          </div>
+
+          <div class="tool-row" data-reveal>
+            <div class="tool-row__intro">
+              <p class="tool-row__num">04 /</p>
+              <h3>Core Subjects</h3>
+              <p>Computer science fundamentals behind reliable software.</p>
+            </div>
+            <ul class="chips">
+              <li>Data Structures</li>
+              <li>OOP</li>
+              <li>DBMS</li>
+              <li>Operating Systems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CERTIFICATIONS (All hyperlinked) ============ -->
+    <section class="section background" id="education">
+      <div class="shell">
+        <div class="background__head" data-reveal>
+          <p class="eyebrow">Background</p>
+          <h2 class="display">Education &amp; <em>certifications.</em></h2>
+        </div>
+
+        <div class="bg-grid">
+          <div class="bg-col" data-reveal>
+            <h3 class="bg-col__title">Education</h3>
+            <ul class="edu">
+              <li>
+                <div>
+                  <h4>B.Tech in Computer Science and Engineering</h4>
+                  <p>Prasad V. Potluri Siddhartha Institute of Technology</p>
+                  <span class="edu__meta">2024 &ndash; 2028</span>
+                </div>
+                <span class="edu__score">CGPA: 8.27</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Intermediate</h4>
+                  <p>Sasi New Gen Junior College</p>
+                  <span class="edu__meta">2022 &ndash; 2024</span>
+                </div>
+                <span class="edu__score">868 / 1000</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Secondary Education (Class X)</h4>
+                  <p>Geethanjali High School</p>
+                  <span class="edu__meta">2021 &ndash; 2022</span>
+                </div>
+                <span class="edu__score">485 / 600</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-col" data-reveal>
+            <h3 class="bg-col__title">Certifications &amp; Badges</h3>
+            <ul class="certs">
+              <li>
+                <a href="https://verify.skilljar.com/c/aggid879ojva" target="_blank" rel="noopener">
+                  <span>AI Fluency Framework &amp; Foundations</span>
+                  <em>Anthropic &middot; May 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7479964942868049920/" target="_blank" rel="noopener">
+                  <span>5-Day AI Agents: Intensive Vibe Coding</span>
+                  <em>Kaggle &middot; Jul 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7482116493636186112/" target="_blank" rel="noopener">
+                  <span>Elements of AI</span>
+                  <em>University of Helsinki &middot; Jul 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.credly.com/go/d0BTP5pQ" target="_blank" rel="noopener">
+                  <span>AWS Academy Cloud Architecting</span>
+                  <em>AWS Academy &middot; Jun 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.credly.com/go/zkgom39s" target="_blank" rel="noopener">
+                  <span>AWS Academy Cloud Foundations</span>
+                  <em>AWS Academy &middot; May 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7413226136903749632/" target="_blank" rel="noopener">
+                  <span>Python Essentials 1 &amp; 2</span>
+                  <em>Cisco &middot; Python Institute</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7390013849158074368/" target="_blank" rel="noopener">
+                  <span>Python Foundation Certification</span>
+                  <em>Infosys Springboard</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://verify.onwingspan.com/" target="_blank" rel="noopener">
+                  <span>Explore Machine Learning using Python</span>
+                  <em>Infosys Springboard &middot; Sep 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://verify.onwingspan.com/" target="_blank" rel="noopener">
+                  <span>Machine Learning Foundation Certification</span>
+                  <em>Infosys Springboard &middot; Oct 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7443505798103707648/" target="_blank" rel="noopener">
+                  <span>Front End Web Developer Certification</span>
+                  <em>Infosys Springboard</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7445762071318937600/" target="_blank" rel="noopener">
+                  <span>The Complete MySQL Bootcamp</span>
+                  <em>Udemy</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://unstop.com/certificate-preview/bb79cf4c-472e-4013-b747-67c72dad820b" target="_blank" rel="noopener">
+                  <span>Adobe University Hackathon 2026 (Round 1)</span>
+                  <em>Unstop &middot; Aug 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://unstop.com/certificate-preview/ec8155b9-aa45-48ea-a65d-9e1f1225036c" target="_blank" rel="noopener">
+                  <span>Code Clash</span>
+                  <em>Unstop &middot; Apr 2026</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7410883034243301376/" target="_blank" rel="noopener">
+                  <span>Problem Solving Using C</span>
+                  <em>BYTS</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/surya-s-b27411310/details/certifications/" target="_blank" rel="noopener">
+                  <span>Communication Skills (STEP)</span>
+                  <em>The Hindu</em>
+                  <b aria-hidden="true">&#8599;</b>
+                </a>
+              </li>
+            </ul>
+            <p class="certs-note">Verify all credentials on <a
+                href="https://www.linkedin.com/in/surya-s-b27411310/details/certifications/" target="_blank"
+                rel="noopener">LinkedIn &#8599;</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT & HELLO MONDAY FOOTER ============ -->
+    <footer class="footer" id="contact">
+      <div class="shell footer__main">
+        <!-- Faint monochrome line-art illustration (left) -->
+        <div class="footer__art" data-reveal aria-hidden="true">
+          <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32">
+              <circle cx="176" cy="118" r="32" />
+              <path d="M148 106 C158 84 198 84 206 108" />
+              <path d="M164 116 h2 M186 116 h2" />
+              <path d="M168 130 Q176 136 184 130" />
+              <path d="M140 156 C116 174 106 214 104 256 H248 C246 214 236 174 212 156" />
+              <rect x="116" y="242" width="124" height="78" rx="6" fill="#f8f6f5" />
+              <path d="M62 320 H340" />
+              <path d="M276 286 H312 V320 H276 Z" />
+              <path d="M312 294 C322 294 322 310 312 310" />
+              <path d="M294 274 Q290 264 296 254" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- 2x2 Hello Monday inquiry grid (right) -->
+        <div class="footer__right" data-reveal>
+          <div class="footer__grid">
+            <div class="footer__cell">
+              <p class="footer__prompt">Want to collaborate?</p>
+              <h3>Build something together</h3>
+              <a class="serif-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=suryatejareddy195@gmail.com" target="_blank" rel="noopener">suryatejareddy195@gmail.com</a>
+            </div>
+
+            <div class="footer__cell">
+              <p class="footer__prompt">Want to say hi?</p>
+              <h3>Call or copy email</h3>
+              <div class="footer__cell-actions">
+                <a class="serif-link" href="tel:+917794902005">+91 77949 02005</a>
+                <button class="copy-btn" id="copy-email" data-email="suryatejareddy195@gmail.com" type="button">Copy
+                  email</button>
+              </div>
+            </div>
+
+            <div class="footer__cell">
+              <p class="footer__prompt">Want to inspect code?</p>
+              <h3>Repositories &amp; DSA</h3>
+              <div class="footer__cell-links">
+                <a class="serif-link" href="https://github.com/suryatejareddy195" target="_blank" rel="noopener">GitHub
+                  &#8599;</a>
+                <a class="serif-link" href="https://leetcode.com/u/33I07jbPLe/" target="_blank" rel="noopener">LeetCode
+                  &#8599;</a>
+                <a class="serif-link" href="https://www.codechef.com/users/surya_reddy_05" target="_blank"
+                  rel="noopener">CodeChef &#8599;</a>
+              </div>
+            </div>
+
+            <div class="footer__cell">
+              <p class="footer__prompt">Want to connect?</p>
+              <h3>Resume &amp; Profile</h3>
+              <div class="footer__cell-links">
+                <a class="serif-link" href="Surya_Teja_Reddy_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)
+                  &#8599;</a>
+                <a class="serif-link" href="https://www.linkedin.com/in/surya-s-b27411310" target="_blank"
+                  rel="noopener">LinkedIn &#8599;</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="footer__form" id="contact-form" action="https://mail.google.com/mail/" method="get" target="_blank" novalidate>
+            <input type="hidden" name="view" value="cm" />
+            <input type="hidden" name="fs" value="1" />
+            <input type="hidden" name="to" value="suryatejareddy195@gmail.com" />
+            <p class="footer__prompt">Or drop a quick message</p>
+            <div class="footer__form-row">
+              <input type="text" name="name" placeholder="Your name" required autocomplete="name"
+                aria-label="Your name" />
+              <input type="email" name="email" placeholder="Your email" required autocomplete="email"
+                aria-label="Your email" />
+            </div>
+            <div class="footer__form-row footer__form-row--msg">
+              <input type="text" name="message" placeholder="Tell me about your idea or role..." required
+                aria-label="Your message" />
+              <button class="btn" id="contact-submit" type="submit">Contact Me &#8599;</button>
+            </div>
+            <p class="footer__form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+      <div class="shell footer__bar">
+        <p>&copy; <span id="year">2026</span> Sanagala Surya Teja Reddy</p>
+        <ul class="footer__nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Certifications</a></li>
+        </ul>
+        <a class="to-top" href="#home" aria-label="Back to top">&#8593;</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <noscript>
+    <p style="text-align:center;padding:20px;font:14px system-ui;color:#000">
+      This portfolio looks best with JavaScript enabled.
+    </p>
+  </noscript>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
