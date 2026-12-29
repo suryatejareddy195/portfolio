@@ -182,6 +182,50 @@
     drift();
   }
 
+  /* ---------------- 8b. Hello Monday project image click animation ---------------- */
+  var projectMediaLinks = Array.prototype.slice.call(document.querySelectorAll('.project__media'));
+  projectMediaLinks.forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      if (reduceMotion || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var href = link.getAttribute('href');
+      if (!href) return;
+      e.preventDefault();
+
+      var rect = link.getBoundingClientRect();
+      var canvas = link.querySelector('.project__canvas');
+      var bg = canvas ? window.getComputedStyle(canvas).backgroundColor : '#f6f5f3';
+      var card = link.closest('.project');
+      var titleEl = card ? card.querySelector('.project__title') : null;
+      var titleText = titleEl ? titleEl.textContent.trim() : '';
+
+      var overlay = document.createElement('div');
+      overlay.className = 'project-transition';
+      overlay.style.backgroundColor = bg;
+      overlay.style.top = rect.top + 'px';
+      overlay.style.left = rect.left + 'px';
+      overlay.style.width = rect.width + 'px';
+      overlay.style.height = rect.height + 'px';
+
+      var label = document.createElement('span');
+      label.className = 'project-transition__title';
+      label.textContent = titleText;
+      overlay.appendChild(label);
+      document.body.appendChild(overlay);
+
+      // Force layout before expanding full-screen
+      overlay.getBoundingClientRect();
+      overlay.classList.add('is-expanded');
+
+      setTimeout(function () {
+        window.open(href, '_blank', 'noopener');
+        overlay.classList.add('is-fading');
+        setTimeout(function () {
+          if (overlay.parentNode) overlay.parentNode.removeChild(overlay);
+        }, 320);
+      }, 420);
+    });
+  });
+
   /* ---------------- 9. Year, copy email & mailto form ---------------- */
   var yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());

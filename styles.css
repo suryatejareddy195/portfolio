@@ -226,7 +226,7 @@ body.menu-open .cursor-trail {
    ============================================================ */
 
 .topbar {
-  position: fixed;
+  position: absolute;
   inset: 0 0 auto 0;
   z-index: 90;
   display: flex;
@@ -1017,6 +1017,50 @@ body.menu-open .cursor-trail {
   transition: transform 0.25s var(--spring), background 0.25s ease, color 0.25s ease;
 }
 .to-top:hover { transform: translateY(-3px); background: var(--ink); color: var(--bg); }
+
+/* ============================================================
+   PROJECT CLICK TRANSITION OVERLAY (Hello Monday style)
+   ============================================================ */
+
+.project-transition {
+  position: fixed;
+  z-index: 9500;
+  pointer-events: none;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  opacity: 1;
+  transition:
+    top 0.42s var(--ease),
+    left 0.42s var(--ease),
+    width 0.42s var(--ease),
+    height 0.42s var(--ease),
+    border-radius 0.42s var(--ease),
+    opacity 0.3s ease;
+}
+.project-transition.is-expanded {
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  border-radius: 0 !important;
+}
+.project-transition.is-fading {
+  opacity: 0;
+}
+.project-transition__title {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(2rem, 5vw, 4rem);
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.28s ease 0.12s, transform 0.35s var(--ease) 0.12s;
+}
+.project-transition.is-expanded .project-transition__title {
+  opacity: 1;
+  transform: none;
+}
 
 /* ============================================================
    RESPONSIVE
