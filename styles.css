@@ -84,7 +84,8 @@ button, input { font: inherit; color: inherit; }
   left: 0;
   pointer-events: none;
   z-index: 9999;
-  transform: translate(-50%, -50%);
+  will-change: transform;
+  transform: translate3d(-100px, -100px, 0) translate(-50%, -50%);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -622,14 +623,16 @@ body.menu-open .cursor-trail {
   position: relative;
   display: block;
   overflow: hidden;
-  border-radius: 6px;
+  border-radius: 8px;
   background: var(--surface);
-  transition: border-radius 0.55s var(--spring), transform 0.55s var(--spring);
+  will-change: transform;
+  transform: translateZ(0);
+  transition: transform 0.38s var(--ease), border-radius 0.38s var(--ease);
 }
-/* Hello Monday signature organic elastic pinch on hover */
+/* Smooth GPU-friendly elastic hover */
 .project__media:hover {
-  border-radius: 38px 14px 38px 14px;
-  transform: scale(0.982);
+  border-radius: 22px;
+  transform: scale(0.985) translateZ(0);
 }
 
 .project__canvas {
@@ -637,10 +640,12 @@ body.menu-open .cursor-trail {
   aspect-ratio: 16 / 10.5;
   display: grid;
   place-items: center;
-  transition: transform 0.65s var(--ease);
+  will-change: transform;
+  transform: translateZ(0);
+  transition: transform 0.45s var(--ease);
 }
 .project--tall .project__canvas { aspect-ratio: 16 / 12.2; }
-.project__media:hover .project__canvas { transform: scale(1.045); }
+.project__media:hover .project__canvas { transform: scale(1.04) translateZ(0); }
 
 .project__canvas--blue { background: #e6eeff; }
 .project__canvas--peach { background: #ffeae0; }
